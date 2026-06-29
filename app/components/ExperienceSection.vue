@@ -1,71 +1,102 @@
 <script setup lang="ts">
+import type { Experience } from "~/types/portfolio";
 
-import type { Experience } from "~/types/portfolio"
-
-interface Props{
-experience: Experience[]
-}
-
-const props = defineProps<Props>()
-
+const { experience } = defineProps<{
+  experience: Experience[];
+}>();
 </script>
 
 <template>
+  <section id="experience" class="py-32">
+    <div class="max-w-6xl mx-auto px-6">
+      <p class="uppercase tracking-[6px] text-blue-400 font-semibold">
+        EXPERIENCE
+      </p>
 
-<section
-id="experience"
-class="py-24 max-w-5xl mx-auto px-6">
+      <h2 class="text-5xl font-bold mt-4">
+        Professional Journey
+      </h2>
 
-<h2 class="text-4xl font-bold mb-12">
+      <div class="relative mt-20">
 
-Experience
+        <!-- Vertical Line -->
+        <div
+          class="absolute left-5 top-0 bottom-0 w-1 bg-slate-800"
+        />
 
-</h2>
+        <div
+          v-for="job in experience"
+          :key="job.title + job.startDate"
+          class="relative pl-16 pb-16"
+        >
 
-<div
-v-for="job in props.experience"
-:key="job.title"
-class="mb-12">
+          <!-- Timeline Dot -->
 
-<h3 class="text-2xl font-semibold">
+          <div
+            class="absolute left-0 top-3 w-10 h-10 rounded-full bg-blue-600 border-4 border-slate-950 flex items-center justify-center"
+          >
+            <div class="w-3 h-3 rounded-full bg-white"></div>
+          </div>
 
-{{ job.title }}
+          <!-- Card -->
 
-</h3>
+          <div
+            class="rounded-3xl border border-slate-800 bg-slate-900/60 backdrop-blur-lg p-8 hover:border-blue-500 hover:-translate-y-2 transition-all duration-300"
+          >
 
-<p class="text-blue-400">
+            <div
+              class="flex flex-col md:flex-row md:justify-between md:items-center gap-2"
+            >
+              <div>
+                <h3 class="text-2xl font-bold">
+                  {{ job.title }}
+                </h3>
 
-{{ job.company }}
+                <p class="text-blue-400 mt-1">
+                  {{ job.company }}
+                </p>
+              </div>
 
-</p>
+              <span class="text-slate-400">
+                {{ job.startDate }} —
+                {{ job.endDate ?? "Present" }}
+              </span>
+            </div>
 
-<p class="text-gray-500">
+            <ul
+              class="mt-6 space-y-3 text-slate-300"
+            >
+              <li
+                v-for="item in job.responsibilities"
+                :key="item"
+                class="flex items-start gap-3"
+              >
+                <Icon
+                  name="heroicons:check-circle"
+                  class="text-blue-400 mt-1"
+                />
 
-{{ job.startDate }}
+                <span>{{ item }}</span>
+              </li>
+            </ul>
 
--
+            <div
+              class="flex flex-wrap gap-3 mt-8"
+            >
+              <span
+                v-for="tech in job.technologies"
+                :key="tech"
+                class="rounded-full bg-blue-600/20 text-blue-300 px-4 py-2 text-sm"
+              >
+                {{ tech }}
+              </span>
+            </div>
 
-{{ job.endDate ?? "Present" }}
+          </div>
 
-</p>
+        </div>
 
-<ul
-class="list-disc ml-6 mt-4">
-
-<li
-
-v-for="item in job.responsibilities"
-
-:key="item">
-
-{{ item }}
-
-</li>
-
-</ul>
-
-</div>
-
-</section>
-
+      </div>
+    </div>
+  </section>
 </template>

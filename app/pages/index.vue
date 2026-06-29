@@ -3,35 +3,23 @@ import { portfolio } from "~/data/portfolio";
 </script>
 
 <template>
-  <div class="bg-slate-950 text-white">
+  <Navbar />
 
-    <Navbar />
+  <HeroSection :hero="portfolio.hero"/>
 
-    <HeroSection
-      :hero="portfolio.hero"
-    />
+  <AboutSection :about="portfolio.about"/>
 
-    <AboutSection
-      :about="portfolio.about"
-    />
+  <SkillsSection :skills="portfolio.skills"/>
 
-    <SkillsSection
-      :skills="portfolio.skills"
-    />
+  <ExperienceSection :experience="portfolio.experience"/>
 
-    <ExperienceSection
-      :experience="portfolio.experience"
-    />
+  <ProjectsSection :projects="portfolio.projects"/>
 
-    <ProjectsSection
-      :projects="portfolio.projects"
-    />
+  <!-- <ContactSection :contact="portfolio.contact"/> -->
 
-    <ContactSection
-      :contact="portfolio.contact"
-    />
-
-    <Footer />
-
-  </div>
+  <Footer
+    :name="portfolio.hero.name"
+    :contact="portfolio.contact"
+    :socials="portfolio.socials"
+  />
 </template>

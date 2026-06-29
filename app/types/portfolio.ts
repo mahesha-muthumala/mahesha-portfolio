@@ -14,7 +14,15 @@ export interface Hero {
 }
 
 export interface About {
-  description: string
+    heading: string
+    description: string
+
+    stats: AboutStat[]
+}
+
+export interface AboutStat {
+    value: string
+    label: string
 }
 
 export interface SkillCategory {
@@ -27,17 +35,30 @@ export interface Experience {
   title: string
   startDate: string
   endDate: string | null
+
   responsibilities: string[]
+
   technologies: string[]
+
+  location?: string
+
+  companyLogo?: string
 }
 
 export interface Project {
-  name: string
-  description: string
-  technologies: string[]
-  github?: string
-  demo?: string
-  image?: string
+    name: string
+
+    description: string
+
+    technologies: string[]
+
+    github?: string
+
+    demo?: string
+
+    image: string
+
+    featured: boolean
 }
 
 export interface Contact {
@@ -53,4 +74,5 @@ export interface Portfolio {
   projects: Project[]
   achievements: string[]
   contact: Contact
+  socials: SocialLinks
 }

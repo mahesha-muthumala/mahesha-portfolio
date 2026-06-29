@@ -23,22 +23,28 @@ export const portfolio: Portfolio = {
   },
 
   about: {
+    heading: "Who I Am",
+
     description:
-      "I specialize in developing enterprise software that automates complex publishing workflows. Throughout my career at Typefi Systems, I've worked on XML-based publishing solutions, automation pipelines, customer-specific implementations and workflow optimization. I enjoy learning new technologies and building clean, maintainable software."
+        "I specialize in developing enterprise publishing software, workflow automation solutions and XML-based systems. I enjoy solving complex engineering problems while continuously learning modern frontend technologies.",
+
+    stats: [
+        {
+            value: "5+",
+            label: "Years Experience"
+        },
+        {
+            value: "20+",
+            label: "Enterprise Projects"
+        },
+        {
+            value: "15+",
+            label: "Technologies"
+        }
+    ]
   },
 
   skills: [
-    {
-      category: "Languages",
-      items: [
-        "JavaScript",
-        "TypeScript",
-        "Java",
-        "XML",
-        "XSLT"
-      ]
-    },
-
     {
       category: "Frontend",
       items: [
@@ -47,35 +53,57 @@ export const portfolio: Portfolio = {
         "React",
         "HTML5",
         "CSS3",
-        "Tailwind CSS"
+        "Tailwind CSS",
+        "JavaScript",
+        "TypeScript"
       ]
     },
-
     {
       category: "Backend",
       items: [
-        "Node.js"
+        "Node.js",
+        "Java",
+        "REST APIs"
       ]
     },
-
     {
-      category: "Automation",
+      category: "Publishing & Automation",
       items: [
-        "Typefi",
-        "ExtendScript",
+        "XML",
+        "XSLT",
+        "XPath",
         "Adobe InDesign Server",
+        "ExtendScript",
         "Workflow Automation"
       ]
     },
-
     {
-      category: "Tools",
+      category: "DevOps & Tools",
       items: [
         "Git",
         "GitHub",
         "Jenkins",
         "CI/CD",
-        "VS Code"
+        "VS Code",
+        "Postman"
+      ]
+    },
+    {
+      category: "Databases",
+      items: [
+        "MySQL",
+        "SQL"
+      ]
+    },
+    {
+      category: "Soft Skills",
+      items: [
+        "Problem Solving",
+        "Technical Leadership",
+        "Agile/Scrum",
+        "Client Communication",
+        "Mentoring",
+        "Team Collaboration"
       ]
     }
   ],
@@ -86,25 +114,25 @@ export const portfolio: Portfolio = {
 
       title: "Senior Software Engineer",
 
-      startDate: "2025-04",
+      startDate: "Apr 2025",
 
       endDate: null,
 
       responsibilities: [
-        "Develop enterprise publishing workflow solutions.",
-        "Design and implement automation features.",
-        "Mentor junior engineers.",
-        "Collaborate with international customers and engineering teams."
+        "Lead the development of enterprise publishing workflow solutions.",
+        "Design and implement scalable automation features.",
+        "Mentor junior engineers and perform code reviews.",
+        "Collaborate with international clients and cross-functional teams.",
+        "Improve system performance and maintainability."
       ],
 
       technologies: [
         "Vue",
-        "Node.js",
-        "JavaScript",
+        "Nuxt",
         "TypeScript",
+        "Java",
         "XML",
-        "XSLT",
-        "Jenkins"
+        "XSLT"
       ]
     },
 
@@ -113,23 +141,24 @@ export const portfolio: Portfolio = {
 
       title: "Software Engineer",
 
-      startDate: "2022-04",
+      startDate: "Apr 2022",
 
-      endDate: "2025-03",
+      endDate: "Mar 2025",
 
       responsibilities: [
-        "Developed publishing automation solutions.",
-        "Implemented XML transformation workflows.",
+        "Developed XML publishing automation workflows.",
+        "Implemented customer-specific software enhancements.",
         "Maintained enterprise applications.",
-        "Delivered customer-specific software enhancements."
+        "Resolved production issues.",
+        "Worked closely with QA and implementation teams."
       ],
 
       technologies: [
-        "JavaScript",
-        "Node.js",
+        "Java",
         "XML",
         "XSLT",
-        "ExtendScript"
+        "Git",
+        "Jenkins"
       ]
     },
 
@@ -138,22 +167,22 @@ export const portfolio: Portfolio = {
 
       title: "Associate Software Engineer",
 
-      startDate: "2020-10",
+      startDate: "Oct 2020",
 
-      endDate: "2022-03",
+      endDate: "Mar 2022",
 
       responsibilities: [
         "Implemented customer change requests.",
-        "Resolved production issues.",
         "Supported enterprise software releases.",
-        "Worked on XML publishing workflows."
+        "Worked on XML publishing workflows.",
+        "Resolved production defects.",
+        "Collaborated with senior developers."
       ],
 
       technologies: [
-        "JavaScript",
+        "Java",
         "XML",
-        "XSLT",
-        "Typefi"
+        "XSLT"
       ]
     }
   ],
@@ -163,20 +192,57 @@ export const portfolio: Portfolio = {
       name: "Developer Portfolio",
 
       description:
-        "A modern portfolio website built using Nuxt 3, Vue 3, TypeScript and Tailwind CSS.",
+          "A modern portfolio built using Nuxt 4, Vue 3, TypeScript and Tailwind CSS with reusable components and responsive design.",
 
       technologies: [
-        "Nuxt",
-        "Vue",
-        "TypeScript",
-        "Tailwind CSS"
+          "Nuxt",
+          "Vue",
+          "TypeScript",
+          "Tailwind"
       ],
 
-      github: "",
+      github: "https://github.com/yourusername/portfolio",
 
-      demo: "",
+      demo: "#",
 
-      image: "/images/projects/portfolio.png"
+      image: "/images/projects/portfolio.jpg",
+
+      featured: true
+    },
+
+    {
+      name: "Publishing Workflow Automation",
+
+      description:
+          "Enterprise publishing workflow solution developed for automating XML-based publishing processes.",
+
+      technologies: [
+          "Java",
+          "XML",
+          "XSLT",
+          "Git"
+      ],
+
+      image: "/images/projects/workflow.jpg",
+
+      featured: true
+    },
+
+    {
+      name: "Content Management Dashboard",
+
+      description:
+          "Internal dashboard for managing publishing workflows and monitoring production tasks.",
+
+      technologies: [
+          "Vue",
+          "Node.js",
+          "REST API"
+      ],
+
+      image: "/images/projects/dashboard.jpg",
+
+      featured: true
     }
   ],
 
@@ -190,5 +256,13 @@ export const portfolio: Portfolio = {
     email: "maheshamuthumala@gmail.com",
 
     mobile: "+94 77 123 4567"
+  },
+
+  socials: {
+    linkedin: "https://linkedin.com/in/your-linkedin",
+
+    github: "https://github.com/your-github",
+
+    facebook: ""
   }
 };

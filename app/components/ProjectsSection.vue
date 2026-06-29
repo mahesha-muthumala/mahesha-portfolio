@@ -1,67 +1,53 @@
 <script setup lang="ts">
+import type { Project } from "~/types/portfolio";
 
-import type { Project } from "~/types/portfolio"
-
-interface Props{
-projects: Project[]
-}
-
-const props = defineProps<Props>()
-
+const { projects } = defineProps<{
+    projects: Project[]
+}>()
 </script>
 
 <template>
 
 <section
 id="projects"
-class="py-24 max-w-6xl mx-auto px-6">
+class="py-32"
+>
 
-<h2 class="text-4xl font-bold mb-12">
+<div class="max-w-7xl mx-auto px-6">
 
-Projects
+<p
+class="uppercase tracking-[6px] text-blue-400 font-semibold"
+>
+
+PROJECTS
+
+</p>
+
+<h2
+class="text-5xl font-bold mt-4"
+>
+
+Things I've Built
 
 </h2>
 
-<div
-class="grid md:grid-cols-2 gap-8">
+<p
+class="text-slate-400 mt-6 max-w-2xl"
+>
 
-<div
-
-v-for="project in props.projects"
-
-:key="project.name"
-
-class="bg-slate-900 rounded-xl p-6">
-
-<h3
-class="text-2xl font-semibold">
-
-{{ project.name }}
-
-</h3>
-
-<p class="mt-4 text-gray-300">
-
-{{ project.description }}
+A collection of personal projects and enterprise solutions that demonstrate my experience in frontend development, workflow automation, and software engineering.
 
 </p>
 
 <div
-class="flex flex-wrap gap-2 mt-6">
+class="grid lg:grid-cols-2 gap-10 mt-20"
+>
 
-<span
-
-v-for="tech in project.technologies"
-
-:key="tech"
-
-class="bg-blue-900 px-3 py-1 rounded-full text-sm">
-
-{{ tech }}
-
-</span>
-
-</div>
+<ProjectCard
+v-for="project in projects"
+:key="project.name"
+:project="project"
+/>
 
 </div>
 
