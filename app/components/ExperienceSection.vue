@@ -1,34 +1,71 @@
+<script setup lang="ts">
+
+import type { Experience } from "~/types/portfolio"
+
+interface Props{
+experience: Experience[]
+}
+
+const props = defineProps<Props>()
+
+</script>
+
 <template>
-  <section class="max-w-6xl mx-auto px-6 py-20">
-    <h2 class="text-3xl font-bold mb-8">Experience</h2>
 
-    <div class="space-y-8">
-      <div>
-        <h3 class="text-xl font-semibold">
-          Senior Software Engineer
-        </h3>
-        <p class="text-sky-400">
-          Typefi • 2025 - Present
-        </p>
-      </div>
+<section
+id="experience"
+class="py-24 max-w-5xl mx-auto px-6">
 
-      <div>
-        <h3 class="text-xl font-semibold">
-          Software Engineer
-        </h3>
-        <p class="text-sky-400">
-          Typefi • 2022 - 2025
-        </p>
-      </div>
+<h2 class="text-4xl font-bold mb-12">
 
-      <div>
-        <h3 class="text-xl font-semibold">
-          Associate Software Engineer
-        </h3>
-        <p class="text-sky-400">
-          Typefi • 2021 - 2022
-        </p>
-      </div>
-    </div>
-  </section>
+Experience
+
+</h2>
+
+<div
+v-for="job in props.experience"
+:key="job.title"
+class="mb-12">
+
+<h3 class="text-2xl font-semibold">
+
+{{ job.title }}
+
+</h3>
+
+<p class="text-blue-400">
+
+{{ job.company }}
+
+</p>
+
+<p class="text-gray-500">
+
+{{ job.startDate }}
+
+-
+
+{{ job.endDate ?? "Present" }}
+
+</p>
+
+<ul
+class="list-disc ml-6 mt-4">
+
+<li
+
+v-for="item in job.responsibilities"
+
+:key="item">
+
+{{ item }}
+
+</li>
+
+</ul>
+
+</div>
+
+</section>
+
 </template>

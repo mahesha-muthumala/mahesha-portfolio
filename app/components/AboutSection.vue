@@ -1,12 +1,34 @@
-<template>
-  <section class="max-w-6xl mx-auto px-6 py-20">
-    <h2 class="text-3xl font-bold mb-6">About</h2>
+<script setup lang="ts">
 
-    <p class="text-slate-300 leading-8">
-      Senior Software Engineer with 5+ years of experience designing
-      workflow automation platforms, structured publishing systems,
-      content transformation pipelines, and enterprise software
-      solutions for international clients.
-    </p>
-  </section>
+import type { About } from "~/types/portfolio"
+
+interface Props{
+    about: About
+}
+
+const props = defineProps<Props>()
+
+</script>
+
+<template>
+
+<section
+id="about"
+class="py-24 max-w-5xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold mb-10">
+
+About Me
+
+</h2>
+
+<p
+class="leading-8 text-gray-300">
+
+{{ props.about.description }}
+
+</p>
+
+</section>
+
 </template>

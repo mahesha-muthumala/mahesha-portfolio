@@ -1,33 +1,79 @@
+<script setup lang="ts">
+
+import type { Hero } from "~/types/portfolio";
+
+interface Props{
+    hero: Hero
+}
+
+const props = defineProps<Props>()
+
+</script>
+
 <template>
-  <section class="max-w-6xl mx-auto px-6 py-24">
-    <p class="text-sky-400 font-medium">
-      Senior Software Engineer
-    </p>
 
-    <h1 class="text-5xl md:text-7xl font-bold mt-4">
-      Mahesha Muthumala
-    </h1>
+<section
+id="home"
+class="min-h-screen flex flex-col items-center justify-center text-center px-6">
 
-    <p class="text-xl text-slate-300 mt-8 max-w-3xl">
-      Building scalable automation platforms,
-      publishing systems, and enterprise software solutions.
-    </p>
+<img
+:src="props.hero.profileImage"
+class="w-44 h-44 rounded-full object-cover border-4 border-blue-500 shadow-xl"
+/>
 
-    <div class="flex flex-wrap gap-8 mt-12">
-      <div>
-        <div class="text-3xl font-bold">5+</div>
-        <div class="text-slate-400">Years Experience</div>
-      </div>
+<h1
+class="text-6xl font-bold mt-8">
 
-      <div>
-        <div class="text-3xl font-bold">1000+</div>
-        <div class="text-slate-400">Page Workflows</div>
-      </div>
+{{ props.hero.name }}
 
-      <div>
-        <div class="text-3xl font-bold">Global</div>
-        <div class="text-slate-400">Client Delivery</div>
-      </div>
-    </div>
-  </section>
+</h1>
+
+<h2
+class="text-3xl text-blue-400 mt-4">
+
+{{ props.hero.title }}
+
+</h2>
+
+<p
+class="max-w-3xl mt-8 text-gray-300 leading-8">
+
+{{ props.hero.summary }}
+
+</p>
+
+<div
+class="flex gap-5 mt-10">
+
+<a
+:href="props.hero.resume"
+target="_blank"
+class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg">
+
+Download CV
+
+</a>
+
+<a
+:href="props.hero.socials.linkedin"
+target="_blank"
+class="border px-6 py-3 rounded-lg">
+
+LinkedIn
+
+</a>
+
+<a
+:href="props.hero.socials.github"
+target="_blank"
+class="border px-6 py-3 rounded-lg">
+
+GitHub
+
+</a>
+
+</div>
+
+</section>
+
 </template>
