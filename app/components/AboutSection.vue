@@ -22,13 +22,26 @@ ABOUT
 </p>
 
 <h2
-class="text-5xl font-bold mt-4"
+class="
+    text-3xl
+    md:text-4xl
+    lg:text-5xl
+    font-bold
+    mt-4
+"
 >
 {{ about.heading }}
 </h2>
 
 <div
-class="grid lg:grid-cols-2 gap-20 mt-16"
+class="
+    grid
+    grid-cols-1
+    lg:grid-cols-2
+    gap-12
+    lg:gap-20
+    mt-16
+  "
 >
 
 <div>
@@ -42,23 +55,50 @@ class="leading-9 text-slate-300 text-lg"
 </div>
 
 <div
-class="grid grid-cols-3 gap-6"
+class="
+    grid
+    grid-cols-1
+    sm:grid-cols-2
+    lg:grid-cols-3
+    gap-6
+  "
 >
 
 <div
 v-for="stat in about.stats"
 :key="stat.label"
-class="rounded-2xl bg-slate-900 border border-slate-800 p-8 text-center hover:border-blue-500 transition"
+class="
+    rounded-2xl
+    bg-slate-900
+    border border-slate-800
+    p-8
+    text-center
+    hover:border-blue-500
+    transition
+    min-h-[220px]
+    flex
+    flex-col
+    justify-center
+"
 >
 
 <h3
-class="text-5xl font-black text-blue-400"
+class="
+    text-4xl
+    md:text-5xl
+    font-black
+    text-blue-400
+"
 >
 {{ stat.value }}
 </h3>
 
 <p
-class="mt-4 text-slate-400"
+class="
+    mt-4
+    text-slate-400
+    text-lg
+"
 >
 {{ stat.label }}
 </p>
