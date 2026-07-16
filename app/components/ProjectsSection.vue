@@ -2,57 +2,83 @@
 import type { Project } from "~/types/portfolio";
 
 const { projects } = defineProps<{
-    projects: Project[]
+  projects: Project[]
 }>()
 </script>
 
 <template>
+  <section
+    id="projects"
+    class="py-20 lg:py-32"
+  >
+    <div
+      class="max-w-7xl mx-auto px-4 md:px-6"
+    >
+      <!-- Heading -->
 
-<section
-id="projects"
-class="py-32"
->
+      <div class="text-center">
+        <p
+          class="
+            uppercase
+            tracking-[4px]
+            md:tracking-[6px]
+            text-blue-400
+            font-semibold
+            text-sm
+          "
+        >
+          PROJECTS
+        </p>
 
-<div class="max-w-7xl mx-auto px-6">
+        <h2
+          class="
+            text-3xl
+            sm:text-4xl
+            lg:text-5xl
+            font-bold
+            mt-4
+          "
+        >
+          Things I've Built
+        </h2>
 
-<p
-class="uppercase tracking-[6px] text-blue-400 font-semibold"
->
+        <p
+          class="
+            text-slate-400
+            mt-6
+            max-w-3xl
+            mx-auto
+            leading-8
+            text-base
+            md:text-lg
+          "
+        >
+          A collection of personal projects and enterprise
+          solutions that demonstrate my experience in
+          frontend development, workflow automation and
+          software engineering.
+        </p>
+      </div>
 
-PROJECTS
+      <!-- Projects -->
 
-</p>
-
-<h2
-class="text-5xl font-bold mt-4"
->
-
-Things I've Built
-
-</h2>
-
-<p
-class="text-slate-400 mt-6 max-w-2xl"
->
-
-A collection of personal projects and enterprise solutions that demonstrate my experience in frontend development, workflow automation, and software engineering.
-
-</p>
-
-<div
-class="grid lg:grid-cols-2 gap-10 mt-20"
->
-
-<ProjectCard
-v-for="project in projects"
-:key="project.name"
-:project="project"
-/>
-
-</div>
-
-</div>
-
-</section>
-
+      <div
+        class="
+          grid
+          grid-cols-1
+          lg:grid-cols-2
+          gap-8
+          lg:gap-10
+          mt-16
+          lg:mt-20
+        "
+      >
+        <ProjectCard
+          v-for="project in projects"
+          :key="project.name"
+          :project="project"
+        />
+      </div>
+    </div>
+  </section>
 </template>

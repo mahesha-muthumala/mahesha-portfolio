@@ -4,19 +4,19 @@ export const portfolio: Portfolio = {
   hero: {
     name: "Mahesha Muthumala",
 
-    title: "Senior Software Engineer | Enterprise Publishing & Workflow Automation",
+    title: "Senior Software Engineer | Full Stack Developer | Automation Engineer | Enterprise Systems",
 
     summary:
-      "I'm a Senior Software Engineer with 5+ years of experience building enterprise publishing solutions, workflow automation systems and scalable software. I'm currently expanding my expertise into modern frontend development using Vue, Nuxt and TypeScript.",
+      "Senior Software Engineer with 5+ years of experience building enterprise software, workflow automation platforms, and scalable applications. Experienced in JavaScript, Java, Node.js, Vue, Nuxt, XML technologies, and system integrations, with a strong focus on designing reliable solutions that simplify complex business processes and deliver meaningful business value.",
 
-    profileImage: "/images/profile.jpg",
+    profileImage: "/images/profile.jpeg",
 
     resume: "/cv/Mahesha_Muthumala_CV.pdf",
 
     socials: {
-      linkedin: "https://linkedin.com/in/your-linkedin",
+      linkedin: "https://linkedin.com/in/mahesha-muthumala",
 
-      github: "https://github.com/your-github",
+      github: "https://github.com/mahesha-muthumala",
 
       facebook: ""
     }
@@ -26,7 +26,7 @@ export const portfolio: Portfolio = {
     heading: "Who I Am",
 
     description:
-        "I specialize in developing enterprise publishing software, workflow automation solutions and XML-based systems. I enjoy solving complex engineering problems while continuously learning modern frontend technologies.",
+        "I enjoy building software that simplifies complex workflows and improves operational efficiency. With experience in enterprise systems, workflow automation, and full-stack JavaScript development, I am passionate about solving challenging engineering problems and continuously learning new technologies.",
 
     stats: [
         {
@@ -130,6 +130,7 @@ export const portfolio: Portfolio = {
         "Vue",
         "Nuxt",
         "TypeScript",
+        "JavaScript",
         "Java",
         "XML",
         "XSLT"
@@ -154,6 +155,7 @@ export const portfolio: Portfolio = {
       ],
 
       technologies: [
+        "JavaScript",
         "Java",
         "XML",
         "XSLT",
@@ -188,59 +190,64 @@ export const portfolio: Portfolio = {
   ],
 
   projects: [
-    {
-      name: "Developer Portfolio",
+    // {
+    //   name: "Developer Portfolio",
 
-      description:
-          "A modern portfolio built using Nuxt 4, Vue 3, TypeScript and Tailwind CSS with reusable components and responsive design.",
+    //   description:
+    //       "A modern portfolio built using Nuxt 4, Vue 3, TypeScript and Tailwind CSS with reusable components and responsive design.",
 
-      technologies: [
-          "Nuxt",
-          "Vue",
-          "TypeScript",
-          "Tailwind"
-      ],
+    //   technologies: [
+    //       "Nuxt",
+    //       "Vue",
+    //       "TypeScript",
+    //       "Tailwind"
+    //   ],
 
-      github: "https://github.com/yourusername/portfolio",
+    //   github: "https://github.com/yourusername/portfolio",
 
-      demo: "#",
+    //   demo: "#",
 
-      image: "/images/projects/portfolio.jpg",
+    //   image: "/images/projects/portfolio.jpg",
 
-      featured: true
-    },
+    //   featured: true
+    // },
 
     {
       name: "Publishing Workflow Automation",
 
       description:
-          "Enterprise publishing workflow solution developed for automating XML-based publishing processes.",
+        "Designed and implemented enterprise automation solutions for document creation and publishing workflows using Adobe InDesign scripting. Built JavaScript-based automation modules integrated with a core Java plugin engine to automate XML transformations, document composition, layout generation, and high-volume publishing processes.",
 
       technologies: [
-          "Java",
-          "XML",
-          "XSLT",
-          "Git"
+        "Adobe InDesign",
+        "JavaScript",
+        "ExtendScript",
+        "Java",
+        "XML",
+        "XSLT",
+        "Git"
       ],
 
-      image: "/images/projects/workflow.jpg",
+      image: "/images/projects/workflow.png",
 
       featured: true
     },
 
     {
-      name: "Content Management Dashboard",
+      name: "Internal Customer Portal",
 
       description:
-          "Internal dashboard for managing publishing workflows and monitoring production tasks.",
+        "Contributed to the development of an internal customer portal built with Vue, Nuxt, and Node.js. Implemented and maintained specific frontend modules and collaborated on backend integrations to support publishing workflow and customer management features.",
 
       technologies: [
-          "Vue",
-          "Node.js",
-          "REST API"
+        "Vue.js",
+        "Nuxt.js",
+        "Node.js",
+        "REST API",
+        "Git"
       ],
 
-      image: "/images/projects/dashboard.jpg",
+      image: "/images/projects/dashboard.png",
 
       featured: true
     }
@@ -259,9 +266,9 @@ export const portfolio: Portfolio = {
   },
 
   socials: {
-    linkedin: "https://linkedin.com/in/your-linkedin",
+    linkedin: "https://linkedin.com/in/mahesha-muthumala",
 
-    github: "https://github.com/your-github",
+    github: "https://github.com/mahesha-muthumala",
 
     facebook: ""
   }

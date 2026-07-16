@@ -7,95 +7,237 @@ const { experience } = defineProps<{
 </script>
 
 <template>
-  <section id="experience" class="py-32">
-    <div class="max-w-6xl mx-auto px-6">
-      <p class="uppercase tracking-[6px] text-blue-400 font-semibold">
-        EXPERIENCE
-      </p>
+  <section
+    id="experience"
+    class="py-20 lg:py-32"
+  >
+    <div
+      class="max-w-6xl mx-auto px-4 md:px-6"
+    >
+      <!-- Heading -->
 
-      <h2 class="text-5xl font-bold mt-4">
-        Professional Journey
-      </h2>
+      <div class="text-center">
+        <p
+          class="
+            uppercase
+            tracking-[4px]
+            md:tracking-[6px]
+            text-blue-400
+            font-semibold
+            text-sm
+          "
+        >
+          EXPERIENCE
+        </p>
 
-      <div class="relative mt-20">
+        <h2
+          class="
+            text-3xl
+            sm:text-4xl
+            lg:text-5xl
+            font-bold
+            mt-4
+          "
+        >
+          Professional Journey
+        </h2>
 
-        <!-- Vertical Line -->
+        <p
+          class="
+            text-slate-400
+            mt-6
+            max-w-2xl
+            mx-auto
+            leading-8
+          "
+        >
+          My career progression and professional experience
+          in software engineering.
+        </p>
+      </div>
+
+      <!-- Timeline -->
+
+      <div
+        class="relative mt-16 lg:mt-20"
+      >
+        <!-- Vertical line desktop only -->
+
         <div
-          class="absolute left-5 top-0 bottom-0 w-1 bg-slate-800"
+          class="
+            hidden
+            md:block
+            absolute
+            left-5
+            top-0
+            bottom-0
+            w-1
+            bg-slate-800
+          "
         />
 
         <div
           v-for="job in experience"
           :key="job.title + job.startDate"
-          class="relative pl-16 pb-16"
+          class="
+            relative
+            md:pl-16
+            pb-10
+            lg:pb-16
+          "
         >
-
-          <!-- Timeline Dot -->
+          <!-- Dot desktop only -->
 
           <div
-            class="absolute left-0 top-3 w-10 h-10 rounded-full bg-blue-600 border-4 border-slate-950 flex items-center justify-center"
+            class="
+              hidden
+              md:flex
+              absolute
+              left-0
+              top-3
+              w-10
+              h-10
+              rounded-full
+              bg-blue-600
+              border-4
+              border-slate-950
+              items-center
+              justify-center
+            "
           >
-            <div class="w-3 h-3 rounded-full bg-white"></div>
+            <div
+              class="
+                w-3
+                h-3
+                rounded-full
+                bg-white
+              "
+            />
           </div>
 
           <!-- Card -->
 
           <div
-            class="rounded-3xl border border-slate-800 bg-slate-900/60 backdrop-blur-lg p-8 hover:border-blue-500 hover:-translate-y-2 transition-all duration-300"
+            class="
+              rounded-3xl
+              border
+              border-slate-800
+              bg-slate-900/60
+              backdrop-blur-lg
+              p-6
+              md:p-8
+              hover:border-blue-500
+              hover:-translate-y-2
+              transition-all
+              duration-300
+            "
           >
+            <!-- Header -->
 
             <div
-              class="flex flex-col md:flex-row md:justify-between md:items-center gap-2"
+              class="
+                flex
+                flex-col
+                lg:flex-row
+                lg:justify-between
+                lg:items-center
+                gap-4
+              "
             >
               <div>
-                <h3 class="text-2xl font-bold">
+                <h3
+                  class="
+                    text-xl
+                    md:text-2xl
+                    font-bold
+                  "
+                >
                   {{ job.title }}
                 </h3>
 
-                <p class="text-blue-400 mt-1">
+                <p
+                  class="
+                    text-blue-400
+                    mt-1
+                  "
+                >
                   {{ job.company }}
                 </p>
               </div>
 
-              <span class="text-slate-400">
-                {{ job.startDate }} —
+              <span
+                class="
+                  text-slate-400
+                  text-sm
+                  md:text-base
+                "
+              >
+                {{ job.startDate }}
+                —
                 {{ job.endDate ?? "Present" }}
               </span>
             </div>
 
+            <!-- Responsibilities -->
+
             <ul
-              class="mt-6 space-y-3 text-slate-300"
+              class="
+                mt-6
+                space-y-4
+                text-slate-300
+              "
             >
               <li
                 v-for="item in job.responsibilities"
                 :key="item"
-                class="flex items-start gap-3"
+                class="
+                  flex
+                  items-start
+                  gap-3
+                "
               >
                 <Icon
                   name="heroicons:check-circle"
-                  class="text-blue-400 mt-1"
+                  class="
+                    text-blue-400
+                    mt-1
+                    shrink-0
+                  "
                 />
 
-                <span>{{ item }}</span>
+                <span>
+                  {{ item }}
+                </span>
               </li>
             </ul>
 
+            <!-- Technologies -->
+
             <div
-              class="flex flex-wrap gap-3 mt-8"
+              class="
+                flex
+                flex-wrap
+                gap-3
+                mt-8
+              "
             >
               <span
                 v-for="tech in job.technologies"
                 :key="tech"
-                class="rounded-full bg-blue-600/20 text-blue-300 px-4 py-2 text-sm"
+                class="
+                  rounded-full
+                  bg-blue-600/20
+                  text-blue-300
+                  px-4
+                  py-2
+                  text-sm
+                "
               >
                 {{ tech }}
               </span>
             </div>
-
           </div>
-
         </div>
-
       </div>
     </div>
   </section>
