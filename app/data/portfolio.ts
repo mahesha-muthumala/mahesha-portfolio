@@ -92,7 +92,7 @@ export const portfolio: Portfolio = {
       category: "Databases",
       items: [
         "MySQL",
-        "SQL"
+        "MongoDB"
       ]
     },
     {
