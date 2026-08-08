@@ -9,7 +9,7 @@ const { experience } = defineProps<{
 <template>
   <section
     id="experience"
-    class="py-20 lg:py-32"
+    class="py-20 lg:py-24"
   >
     <div
       class="max-w-6xl mx-auto px-4 md:px-6"
@@ -84,6 +84,7 @@ const { experience } = defineProps<{
             md:pl-16
             pb-10
             lg:pb-16
+            last:pb-0
           "
         >
           <!-- Dot desktop only -->

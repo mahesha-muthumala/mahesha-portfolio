@@ -10,7 +10,7 @@ const { about } = defineProps<{
 
 <section
 id="about"
-class="py-32"
+class="py-20 lg:py-24"
 >
 
 <div class="max-w-7xl mx-auto px-6">

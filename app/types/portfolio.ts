@@ -2,6 +2,7 @@ export interface SocialLinks {
   linkedin: string
   github?: string
   facebook?: string
+  medium: string
 }
 
 export interface Hero {

@@ -1,189 +1,189 @@
 <script setup lang="ts">
-import type { Contact } from "~/types/portfolio"
+import type { Contact, SocialLinks } from "~/types/portfolio"
 
 const { contact } = defineProps<{
-  contact: Contact
+  name: string;
+  contact: Contact;
+  socials: SocialLinks;
 }>()
 </script>
 
 <template>
   <section
     id="contact"
-    class="py-20 lg:py-32"
+    class="py-20 lg:py-24"
   >
     <div
-      class="max-w-5xl mx-auto px-4 md:px-6 text-center"
-    >
-      <!-- Heading -->
+      class="
+        border-t
+        border-slate-800
+        my-8
+        lg:my-12
+      "
+    />
+    <!-- CTA -->
 
-      <p
-        class="
-          uppercase
-          tracking-[4px]
-          md:tracking-[6px]
-          text-blue-400
-          font-semibold
-          text-sm
-        "
-      >
-        CONTACT
-      </p>
-
-      <h2
-        class="
-          text-3xl
-          sm:text-4xl
-          lg:text-5xl
-          font-bold
-          mt-4
-        "
-      >
-        Let's Work Together
-      </h2>
-
-      <p
-        class="
-          text-slate-400
-          mt-6
-          max-w-2xl
-          mx-auto
-          leading-8
-        "
-      >
-        I'm always interested in discussing software
-        engineering opportunities, cloud technologies,
-        workflow automation and exciting projects.
-      </p>
-
-      <!-- Cards -->
-
-      <div
-        class="
-          grid
-          md:grid-cols-2
-          gap-6
-          mt-16
-        "
-      >
-        <!-- Email -->
+      <div class="text-center">
+        <!-- Logo -->
 
         <a
-          :href="`mailto:${contact.email}`"
+          href="#home"
           class="
-            rounded-3xl
-            border
-            border-slate-800
-            bg-slate-900/60
-            backdrop-blur
-            p-8
-            hover:border-blue-500
-            hover:-translate-y-2
-            transition-all
-            duration-300
+            inline-block
+            text-2xl
+            font-bold
+            bg-gradient-to-r
+            from-blue-400
+            to-cyan-300
+            bg-clip-text
+            text-transparent
           "
         >
-          <div
-            class="
-              flex
-              justify-center
-              mb-6
-            "
-          >
-            <div
-              class="
-                w-16
-                h-16
-                rounded-2xl
-                bg-blue-600/20
-                flex
-                items-center
-                justify-center
-              "
-            >
-              <Icon
-                name="heroicons:envelope"
-                size="30"
-                class="text-blue-400"
-              />
-            </div>
-          </div>
-
-          <h3
-            class="text-2xl font-bold"
-          >
-            Email
-          </h3>
-
-          <p
-            class="
-              mt-4
-              text-slate-300
-              break-all
-            "
-          >
-            {{ contact.email }}
-          </p>
+          {{ name }}
         </a>
 
-        <!-- Phone -->
-
-        <a
-          :href="`tel:${contact.mobile}`"
+        <h2
           class="
-            rounded-3xl
-            border
-            border-slate-800
-            bg-slate-900/60
-            backdrop-blur
-            p-8
-            hover:border-blue-500
-            hover:-translate-y-2
-            transition-all
-            duration-300
+            text-3xl
+            md:text-4xl
+            font-bold
+            mt-6
           "
         >
-          <div
+          Let's Build Something Great Together
+        </h2>
+
+        <p
+          class="
+            text-slate-400
+            max-w-2xl
+            mx-auto
+            mt-6
+            leading-8
+          "
+        >
+          I'm always interested in discussing enterprise software, workflow automation, full-stack development, cloud technologies, and opportunities to contribute to innovative teams and products.
+        </p>
+
+        <!-- CTA Buttons -->
+
+        <div
+          class="
+            flex
+            flex-col
+            sm:flex-row
+            justify-center
+            gap-4
+            mt-10
+          "
+        >
+          <a
+            :href="`mailto:${contact.email}`"
             class="
               flex
+              items-center
               justify-center
-              mb-6
+              gap-2
+              w-full
+              sm:w-auto
+              bg-blue-600
+              hover:bg-blue-700
+              px-6
+              py-3
+              rounded-xl
+              transition
+              hover:-translate-y-1
             "
           >
-            <div
-              class="
-                w-16
-                h-16
-                rounded-2xl
-                bg-blue-600/20
-                flex
-                items-center
-                justify-center
-              "
-            >
-              <Icon
-                name="heroicons:phone"
-                size="30"
-                class="text-blue-400"
-              />
-            </div>
-          </div>
+            <Icon
+              name="heroicons:envelope"
+            />
 
-          <h3
-            class="text-2xl font-bold"
-          >
-            Phone
-          </h3>
+            Email Me
+          </a>
 
-          <p
+          <a
+            :href="socials.linkedin"
+            target="_blank"
             class="
-              mt-4
-              text-slate-300
+              flex
+              items-center
+              justify-center
+              gap-2
+              w-full
+              sm:w-auto
+              border
+              border-slate-700
+              px-6
+              py-3
+              rounded-xl
+              hover:bg-slate-800
+              transition
+              hover:-translate-y-1
             "
           >
-            {{ contact.mobile }}
-          </p>
-        </a>
+            <Icon
+              name="mdi:linkedin"
+            />
+
+            LinkedIn
+          </a>
+
+          <a
+            v-if="socials.github"
+            :href="socials.github"
+            target="_blank"
+            class="
+              flex
+              items-center
+              justify-center
+              gap-2
+              w-full
+              sm:w-auto
+              border
+              border-slate-700
+              px-6
+              py-3
+              rounded-xl
+              hover:bg-slate-800
+              transition
+              hover:-translate-y-1
+            "
+          >
+            <Icon
+              name="mdi:github"
+            />
+
+            GitHub
+          </a>
+          <a
+            v-if="socials.medium"
+            :href="socials.medium"
+            target="_blank"
+            class="
+              flex
+              items-center
+              justify-center
+              gap-2
+              w-full
+              sm:w-auto
+              border
+              border-slate-700
+              px-6
+              py-3
+              rounded-xl
+              hover:bg-slate-800
+              transition
+              hover:-translate-y-1
+            "
+          >
+            <Icon
+              name="mdi:medium"
+            />
+
+            Medium
+          </a>
+        </div>
       </div>
-    </div>
   </section>
 </template>

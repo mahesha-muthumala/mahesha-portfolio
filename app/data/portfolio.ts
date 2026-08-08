@@ -18,7 +18,9 @@ export const portfolio: Portfolio = {
 
       github: "https://github.com/mahesha-muthumala",
 
-      facebook: ""
+      facebook: "",
+
+      medium: "https://mahe-sha.medium.com/"
     }
   },
 
@@ -270,6 +272,8 @@ export const portfolio: Portfolio = {
 
     github: "https://github.com/mahesha-muthumala",
 
-    facebook: ""
+    facebook: "",
+
+    medium: "https://mahe-sha.medium.com/"
   }
 };

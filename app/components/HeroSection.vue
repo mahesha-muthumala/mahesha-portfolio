@@ -9,7 +9,7 @@ const { hero } = defineProps<{
 <template>
   <section
     id="home"
-    class="relative min-h-screen flex items-center overflow-hidden pt-32 pb-20 lg:pt-24 lg:pb-32"
+    class="relative min-h-screen overflow-hidden pt-32 pb-24 lg:pt-28 lg:pb-32"
   >
     <!-- Background -->
 
@@ -152,117 +152,6 @@ const { hero } = defineProps<{
         >
           {{ hero.summary }}
         </p>
-
-        <!-- Buttons -->
-
-        <div
-          class="
-            mt-12
-            flex
-            flex-col
-            sm:flex-row
-            flex-wrap
-            justify-center
-            lg:justify-start
-            gap-4
-            w-full
-          "
-        >
-          <!-- Resume -->
-
-          <a
-            :href="hero.resume"
-            target="_blank"
-            class="
-              flex
-              items-center
-              justify-center
-              gap-2
-              w-full
-              sm:w-auto
-              rounded-xl
-              bg-blue-600
-              px-7
-              py-4
-              font-medium
-              hover:bg-blue-700
-              hover:-translate-y-1
-              transition-all
-              duration-300
-              shadow-lg
-              shadow-blue-900/40
-            "
-          >
-            <Icon
-              name="heroicons:arrow-down-tray"
-              size="22"
-            />
-
-            Download Resume
-          </a>
-
-          <!-- Github -->
-
-          <a
-            :href="hero.socials.github"
-            target="_blank"
-            class="
-              flex
-              items-center
-              justify-center
-              gap-2
-              w-full
-              sm:w-auto
-              rounded-xl
-              border
-              border-slate-700
-              px-7
-              py-4
-              hover:bg-slate-800
-              hover:-translate-y-1
-              transition-all
-              duration-300
-            "
-          >
-            <Icon
-              name="mdi:github"
-              size="22"
-            />
-
-            GitHub
-          </a>
-
-          <!-- Linkedin -->
-
-          <a
-            :href="hero.socials.linkedin"
-            target="_blank"
-            class="
-              flex
-              items-center
-              justify-center
-              gap-2
-              w-full
-              sm:w-auto
-              rounded-xl
-              border
-              border-slate-700
-              px-7
-              py-4
-              hover:bg-slate-800
-              hover:-translate-y-1
-              transition-all
-              duration-300
-            "
-          >
-            <Icon
-              name="mdi:linkedin"
-              size="22"
-            />
-
-            LinkedIn
-          </a>
-        </div>
       </div>
 
       <!-- RIGHT -->
@@ -328,6 +217,163 @@ const { hero } = defineProps<{
             "
           />
         </div>
+      </div>
+    </div>
+
+    <!-- Social Links -->
+
+    <div
+      class="
+        relative
+        z-10
+        max-w-7xl
+        mx-auto
+        w-full
+        px-4
+        md:px-6
+        lg:px-8
+        mt-16
+      "
+    >
+      <div
+        class="
+          flex
+          flex-wrap
+          justify-center
+          items-center
+          gap-4
+        "
+      >
+
+        <!-- Resume -->
+
+        <a
+          :href="hero.resume"
+          target="_blank"
+          class="
+            flex
+            items-center
+            justify-center
+            gap-2
+            w-full
+            sm:w-auto
+            rounded-xl
+            bg-blue-600
+            px-7
+            py-4
+            font-medium
+            hover:bg-blue-700
+            hover:-translate-y-1
+            transition-all
+            duration-300
+            shadow-lg
+            shadow-blue-900/40
+          "
+        >
+          <Icon
+            name="heroicons:arrow-down-tray"
+            size="22"
+          />
+
+          Download Resume
+        </a>
+
+        <!-- GitHub -->
+
+        <a
+          :href="hero.socials.github"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="
+            flex
+            items-center
+            justify-center
+            gap-2
+            rounded-xl
+            border
+            border-slate-700
+            bg-slate-900/40
+            px-7
+            py-4
+            hover:bg-slate-800
+            hover:border-blue-500
+            hover:-translate-y-1
+            transition-all
+            duration-300
+          "
+        >
+          <Icon
+            name="mdi:github"
+            size="22"
+          />
+
+          GitHub
+        </a>
+
+        <!-- LinkedIn -->
+
+        <a
+          :href="hero.socials.linkedin"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="
+            flex
+            items-center
+            justify-center
+            gap-2
+            rounded-xl
+            border
+            border-slate-700
+            bg-slate-900/40
+            px-7
+            py-4
+            hover:bg-slate-800
+            hover:border-blue-500
+            hover:-translate-y-1
+            transition-all
+            duration-300
+          "
+        >
+          <Icon
+            name="mdi:linkedin"
+            size="22"
+          />
+
+          LinkedIn
+        </a>
+
+        <!-- Medium -->
+
+        <a
+          :href="hero.socials.medium"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="
+            flex
+            items-center
+            justify-center
+            gap-2
+            rounded-xl
+            border
+            border-slate-700
+            bg-slate-900/40
+            px-7
+            py-4
+            hover:bg-slate-800
+            hover:border-blue-500
+            hover:-translate-y-1
+            transition-all
+            duration-300
+          "
+        >
+          <Icon
+            name="mdi:medium"
+            size="22"
+          />
+
+          Medium
+        </a>
+
       </div>
     </div>
 

@@ -9,7 +9,7 @@ const { skills } = defineProps<{
 <template>
   <section
     id="skills"
-    class="py-20 lg:py-32"
+    class="py-20 lg:py-24"
   >
     <div
       class="max-w-7xl mx-auto px-4 md:px-6"

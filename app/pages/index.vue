@@ -15,11 +15,12 @@ import { portfolio } from "~/data/portfolio";
 
   <ProjectsSection :projects="portfolio.projects"/>
 
-  <!-- <ContactSection :contact="portfolio.contact"/> -->
-
-  <Footer
+  <ContactSection 
     :name="portfolio.hero.name"
     :contact="portfolio.contact"
     :socials="portfolio.socials"
   />
+
+  <Footer :name="portfolio.hero.name"/>
+  
 </template>
