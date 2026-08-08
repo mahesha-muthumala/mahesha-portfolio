@@ -4,10 +4,10 @@ export const portfolio: Portfolio = {
   hero: {
     name: "Mahesha Muthumala",
 
-    title: "Senior Software Engineer | Full Stack Developer | Automation Engineer | Enterprise Systems",
+    title: "Senior Software Engineer | Full Stack & Automation | Enterprise Solutions",
 
     summary:
-      "Senior Software Engineer with 5+ years of experience building enterprise software, workflow automation platforms, and scalable applications. Experienced in JavaScript, Java, Node.js, Vue, Nuxt, XML technologies, and system integrations, with a strong focus on designing reliable solutions that simplify complex business processes and deliver meaningful business value.",
+      "Senior Software Engineer specializing in enterprise systems, workflow automation, and full-stack development. I build reliable solutions that simplify complex business processes and solve real-world engineering challenges.",
 
     profileImage: "/images/profile.jpeg",
 
@@ -28,7 +28,7 @@ export const portfolio: Portfolio = {
     heading: "Who I Am",
 
     description:
-        "I enjoy building software that simplifies complex workflows and improves operational efficiency. With experience in enterprise systems, workflow automation, and full-stack JavaScript development, I am passionate about solving challenging engineering problems and continuously learning new technologies.",
+        "I enjoy building software that simplifies complex workflows and improves operational efficiency. With experience in enterprise systems, workflow automation, and full-stack development, I am passionate about solving challenging engineering problems, designing reliable solutions, and continuously learning new technologies. I enjoy turning complex business requirements into practical technical solutions and working collaboratively to deliver meaningful results.",
 
     stats: [
         {
@@ -50,44 +50,48 @@ export const portfolio: Portfolio = {
     {
       category: "Frontend",
       items: [
+        "JavaScript (ES6+)",
+        "TypeScript",
         "Vue.js",
         "Nuxt 3",
         "React",
         "HTML5",
         "CSS3",
-        "Tailwind CSS",
-        "JavaScript",
-        "TypeScript"
+        "Tailwind CSS"
       ]
     },
     {
-      category: "Backend",
+      category: "Backend & APIs",
       items: [
         "Node.js",
         "Java",
-        "REST APIs"
+        "REST APIs",
+        "API Integration",
+        "System Integration"
       ]
     },
     {
-      category: "Publishing & Automation",
+      category: "Automation & Enterprise Systems",
       items: [
+        "Workflow Automation",
         "XML",
         "XSLT",
         "XPath",
         "Adobe InDesign Server",
         "ExtendScript",
-        "Workflow Automation"
+        "Enterprise Publishing Systems"
       ]
     },
     {
-      category: "DevOps & Tools",
+      category: "DevOps & Development Tools",
       items: [
         "Git",
         "GitHub",
+        "GitHub Actions",
         "Jenkins",
         "CI/CD",
-        "VS Code",
-        "Postman"
+        "Postman",
+        "VS Code"
       ]
     },
     {
@@ -98,14 +102,17 @@ export const portfolio: Portfolio = {
       ]
     },
     {
-      category: "Soft Skills",
+      category: "Engineering Practices",
       items: [
+        "Software Architecture",
+        "Agile/Scrum",
+        "Code Reviews",
+        "Testing",
+        "Technical Documentation",
         "Problem Solving",
         "Technical Leadership",
-        "Agile/Scrum",
-        "Client Communication",
         "Mentoring",
-        "Team Collaboration"
+        "Client Communication"
       ]
     }
   ],
@@ -118,24 +125,24 @@ export const portfolio: Portfolio = {
 
       startDate: "Apr 2025",
 
-      endDate: null,
+      endDate: "Jul 2026",
 
       responsibilities: [
-        "Lead the development of enterprise publishing workflow solutions.",
-        "Design and implement scalable automation features.",
-        "Mentor junior engineers and perform code reviews.",
-        "Collaborate with international clients and cross-functional teams.",
-        "Improve system performance and maintainability."
+        "Designed and developed enterprise publishing and workflow automation solutions.",
+        "Translated customer requirements into technical solutions, including solution estimates and prototypes.",
+        "Acted as a technical point of contact for customer implementations and complex technical issues.",
+        "Contributed to solution design, architecture discussions, code reviews, and core product development.",
+        "Collaborated with international customers, consultants, product teams, and engineers to deliver reliable solutions.",
+        "Mentored engineers through technical discussions, code reviews, and knowledge sharing."
       ],
 
       technologies: [
+        "JavaScript",
+        "TypeScript",
         "Vue",
         "Nuxt",
-        "TypeScript",
-        "JavaScript",
         "Java",
-        "XML",
-        "XSLT"
+        "ExtendScript"
       ]
     },
 
@@ -149,11 +156,12 @@ export const portfolio: Portfolio = {
       endDate: "Mar 2025",
 
       responsibilities: [
-        "Developed XML publishing automation workflows.",
-        "Implemented customer-specific software enhancements.",
-        "Maintained enterprise applications.",
-        "Resolved production issues.",
-        "Worked closely with QA and implementation teams."
+        "Developed and maintained enterprise publishing applications and workflow automation solutions.",
+        "Implemented customer-specific enhancements based on business and technical requirements.",
+        "Developed JavaScript automation and XML-based document processing workflows.",
+        "Investigated and resolved production issues across applications, data transformations, and integrations.",
+        "Collaborated with QA, consultants, implementation teams, and developers throughout the software development lifecycle.",
+        "Contributed to CI/CD, code reviews, testing, and continuous improvement initiatives."
       ],
 
       technologies: [
@@ -162,7 +170,8 @@ export const portfolio: Portfolio = {
         "XML",
         "XSLT",
         "Git",
-        "Jenkins"
+        "Jenkins",
+        "CI/CD"
       ]
     },
 
@@ -176,17 +185,19 @@ export const portfolio: Portfolio = {
       endDate: "Mar 2022",
 
       responsibilities: [
-        "Implemented customer change requests.",
-        "Supported enterprise software releases.",
-        "Worked on XML publishing workflows.",
-        "Resolved production defects.",
-        "Collaborated with senior developers."
+        "Developed software components supporting enterprise publishing and automation workflows.",
+        "Implemented customer change requests and enhancements across existing applications.",
+        "Worked with Java, XML, and XSLT to support document processing and publishing workflows.",
+        "Investigated and resolved software defects and production issues.",
+        "Contributed to testing, debugging, code reviews, and software release activities.",
+        "Collaborated with senior engineers to develop reliable and maintainable solutions."
       ],
 
       technologies: [
         "Java",
         "XML",
-        "XSLT"
+        "XSLT",
+        "Jenkins"
       ]
     }
   ],

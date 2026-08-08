@@ -53,10 +53,7 @@ const { projects } = defineProps<{
             md:text-lg
           "
         >
-          A collection of personal projects and enterprise
-          solutions that demonstrate my experience in
-          frontend development, workflow automation and
-          software engineering.
+          A selection of personal and professional projects showcasing my experience in building full-stack applications, workflow automation solutions, and enterprise software.
         </p>
       </div>
 
