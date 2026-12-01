@@ -203,27 +203,29 @@ export const portfolio: Portfolio = {
   ],
 
   projects: [
-    // {
-    //   name: "Developer Portfolio",
+    {
+      name: 'Fluentsil – AI English Speaking Coach',
 
-    //   description:
-    //       "A modern portfolio built using Nuxt 4, Vue 3, TypeScript and Tailwind CSS with reusable components and responsive design.",
+      description: 'An AI-powered English speaking practice application for Sinhala-speaking learners. Integrates Google Gemini to provide interactive conversations, grammar corrections, Sinhala explanations, and retry-based learning. Includes voice interaction and persistent learning progress tracking.',
 
-    //   technologies: [
-    //       "Nuxt",
-    //       "Vue",
-    //       "TypeScript",
-    //       "Tailwind"
-    //   ],
+      technologies: [
+          'Nuxt 4',
+          'Vue 3',
+          'TypeScript',
+          'Tailwind CSS 4',
+          'Google Gemini API',
+          'Web Speech API',
+          'LocalStorage'
+      ],
 
-    //   github: "https://github.com/yourusername/portfolio",
+      github: 'https://github.com/mahesha-muthumala/fluentsil',
 
-    //   demo: "#",
+      demo: 'https://fluentsil.vercel.app/',
 
-    //   image: "/images/projects/portfolio.jpg",
+      image: '/images/projects/fluentsil.png',
 
-    //   featured: true
-    // },
+      featured: true
+    },
 
     {
       name: "Publishing Workflow Automation",
