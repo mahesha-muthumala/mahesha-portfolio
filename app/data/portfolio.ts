@@ -36,12 +36,12 @@ export const portfolio: Portfolio = {
             label: "Years Experience"
         },
         {
-            value: "20+",
-            label: "Enterprise Projects"
+            value: "15+",
+            label: "Enterprise Customers"
         },
         {
-            value: "15+",
-            label: "Technologies"
+            value: "5+",
+            label: "Countries"
         }
     ]
   },
@@ -95,10 +95,10 @@ export const portfolio: Portfolio = {
       ]
     },
     {
-      category: "Databases",
+      category: "AI/ML",
       items: [
-        "MySQL",
-        "MongoDB"
+        "TensorFlow/ Keras",
+        "Google Gemini Api Integration"
       ]
     },
     {
@@ -128,12 +128,10 @@ export const portfolio: Portfolio = {
       endDate: "Jul 2026",
 
       responsibilities: [
-        "Designed and developed enterprise publishing and workflow automation solutions.",
-        "Translated customer requirements into technical solutions, including solution estimates and prototypes.",
-        "Acted as a technical point of contact for customer implementations and complex technical issues.",
-        "Contributed to solution design, architecture discussions, code reviews, and core product development.",
-        "Collaborated with international customers, consultants, product teams, and engineers to deliver reliable solutions.",
-        "Mentored engineers through technical discussions, code reviews, and knowledge sharing."
+        "Led the design and delivery of customer-specific publishing automation solutions for 15+ enterprise customers across 5+ countries, translating business requirements into estimates, prototypes and production releases.",
+        "Acted as the technical point of contact for customer implementations, diagnosing and resolving complex integration and data-transformation issues.",
+        "Contributed to core product development in JavaScript/TypeScript, Java and Vue/Nuxt, and took part in architecture discussions and technical design reviews.",
+        "Mentored engineers through code reviews, pairing and knowledge-sharing sessions, helping them understand complex concepts and work more independently."
       ],
 
       technologies: [
@@ -156,12 +154,9 @@ export const portfolio: Portfolio = {
       endDate: "Mar 2025",
 
       responsibilities: [
-        "Developed and maintained enterprise publishing applications and workflow automation solutions.",
-        "Implemented customer-specific enhancements based on business and technical requirements.",
-        "Developed JavaScript automation and XML-based document processing workflows.",
-        "Investigated and resolved production issues across applications, data transformations, and integrations.",
-        "Collaborated with QA, consultants, implementation teams, and developers throughout the software development lifecycle.",
-        "Contributed to CI/CD, code reviews, testing, and continuous improvement initiatives."
+        "Built and maintained enterprise publishing applications and workflow automation solutions using JavaScript, Java, XML and XSLT, including automation and XML document-processing workflows that replaced manual production steps and handled very large, high-volume documents.",
+        "Delivered customer-specific enhancements from requirements through release with QA, consultants and implementation teams, and resolved production issues across applications, data transformations and integrations, reducing recurring incidents and speeding up resolution.",
+        "Wrote unit and integration tests and contributed to CI/CD pipelines (Git, Jenkins) and code reviews to improve release reliability."
       ],
 
       technologies: [
@@ -180,17 +175,14 @@ export const portfolio: Portfolio = {
 
       title: "Associate Software Engineer",
 
-      startDate: "Oct 2020",
+      startDate: "May 2021",
 
       endDate: "Mar 2022",
 
       responsibilities: [
-        "Developed software components supporting enterprise publishing and automation workflows.",
-        "Implemented customer change requests and enhancements across existing applications.",
-        "Worked with Java, XML, and XSLT to support document processing and publishing workflows.",
-        "Investigated and resolved software defects and production issues.",
-        "Contributed to testing, debugging, code reviews, and software release activities.",
-        "Collaborated with senior engineers to develop reliable and maintainable solutions."
+        "Developed Java, XML and XSLT components and implemented customer change requests for enterprise publishing and automation workflows.",
+        "Investigated, debugged and fixed software defects and production issues.",
+        "Wrote unit and integration tests and took part in code reviews and release activities, working with senior engineers to deliver maintainable code."
       ],
 
       technologies: [
@@ -198,6 +190,25 @@ export const portfolio: Portfolio = {
         "XML",
         "XSLT",
         "Jenkins"
+      ]
+    },
+
+    {
+      company: "Agaya Holdings",
+
+      title: "Software Development & Application Support Intern",
+
+      startDate: "Aug 2019",
+
+      endDate: "Feb 2020",
+
+      responsibilities: [
+        "Contributed to Robotic Process Automation (RPA) solutions in the financial services domain.",
+        "Wrote scripts and utilities to process OCR and ICR-generated data, reducing manual data entry."
+      ],
+
+      technologies: [
+        "JavaScript"
       ]
     }
   ],
