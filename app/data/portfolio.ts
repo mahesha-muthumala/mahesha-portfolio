@@ -7,7 +7,7 @@ export const portfolio: Portfolio = {
     title: "Senior Software Engineer | Full Stack & Automation | Enterprise Solutions",
 
     summary:
-      "Senior Software Engineer specializing in enterprise systems, workflow automation, and full-stack development. I build reliable solutions that simplify complex business processes and solve real-world engineering challenges.",
+      "I build enterprise workflow automation and full-stack applications with JavaScript/TypeScript, Java, Node.js and Vue/Nuxt. Based in Sri Lanka and open to remote and relocation opportunities.",
 
     profileImage: "/images/profile.jpeg",
 
@@ -28,7 +28,7 @@ export const portfolio: Portfolio = {
     heading: "Who I Am",
 
     description:
-        "I enjoy building software that simplifies complex workflows and improves operational efficiency. With experience in enterprise systems, workflow automation, and full-stack development, I am passionate about solving challenging engineering problems, designing reliable solutions, and continuously learning new technologies. I enjoy turning complex business requirements into practical technical solutions and working collaboratively to deliver meaningful results.",
+        "I\'m a Senior Software Engineer with 5+ years of experience building enterprise workflow automation and full-stack applications. My work spans JavaScript\/TypeScript, Java, Node.js, Vue\/Nuxt and XML technologies, from automation that handles high-volume document publishing to customer-facing web applications. I enjoy diagnosing complex integration problems, writing well-tested code, and mentoring other engineers. I\'m now looking for remote or relocation opportunities where I can keep solving practical engineering problems.",
 
     stats: [
         {
