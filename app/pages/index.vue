@@ -15,6 +15,8 @@ import { portfolio } from "~/data/portfolio";
 
   <ProjectsSection :projects="portfolio.projects"/>
 
+  <EducationSection :education="portfolio.education" />
+
   <ContactSection 
     :name="portfolio.hero.name"
     :contact="portfolio.contact"

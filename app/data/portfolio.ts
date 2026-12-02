@@ -50,11 +50,10 @@ export const portfolio: Portfolio = {
     {
       category: "Frontend",
       items: [
-        "JavaScript (ES6+)",
+        "JavaScript",
         "TypeScript",
         "Vue.js",
-        "Nuxt 3",
-        "React",
+        "Nuxt",
         "HTML5",
         "CSS3",
         "Tailwind CSS"
@@ -276,6 +275,21 @@ export const portfolio: Portfolio = {
       image: "/images/projects/dashboard.png",
 
       featured: true
+    }
+  ],
+
+  education: [
+    {
+      degree: "Bachelor of Science in Software Engineering",
+
+      institution: "University of Kelaniya",
+
+      year: "2021",
+
+      result: "Second Class Upper Division | GPA: 3.41",
+
+      description:
+        "Developed a strong foundation in software engineering, programming, software development methodologies, and computer science."
     }
   ],
 

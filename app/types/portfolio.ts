@@ -62,6 +62,14 @@ export interface Project {
     featured: boolean
 }
 
+export interface Education {
+  degree: string;
+  institution: string;
+  year: string;
+  result?: string;
+  description?: string;
+}
+
 export interface Contact {
   email: string
   mobile: string
@@ -73,6 +81,7 @@ export interface Portfolio {
   skills: SkillCategory[]
   experience: Experience[]
   projects: Project[]
+  education: Education[]
   achievements: string[]
   contact: Contact
   socials: SocialLinks
