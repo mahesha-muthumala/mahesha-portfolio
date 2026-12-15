@@ -7,7 +7,7 @@ export const portfolio: Portfolio = {
     title: "Senior Software Engineer | Full Stack & Automation | Enterprise Solutions",
 
     summary:
-      "I build enterprise workflow automation and full-stack applications with JavaScript/TypeScript, Java, Node.js and Vue/Nuxt. Based in Sri Lanka and open to remote and relocation opportunities.",
+      "Senior Software Engineer with 5+ years of experience in enterprise publishing software, document and workflow automation, and customer-facing professional services.",
 
     profileImage: "/images/profile.jpeg",
 
@@ -28,7 +28,7 @@ export const portfolio: Portfolio = {
     heading: "Who I Am",
 
     description:
-        "I\'m a Senior Software Engineer with 5+ years of experience building enterprise workflow automation and full-stack applications. My work spans JavaScript\/TypeScript, Java, Node.js, Vue\/Nuxt and XML technologies, from automation that handles high-volume document publishing to customer-facing web applications. I enjoy diagnosing complex integration problems, writing well-tested code, and mentoring other engineers. I\'m now looking for remote or relocation opportunities where I can keep solving practical engineering problems.",
+        "I\'m a Senior Software Engineer with 5+ years of experience in enterprise publishing software, document and workflow automation, and customer-facing professional services. I enjoy diagnosing complex integration problems and writing well-tested code. I\'m now looking for opportunities where I can keep solving practical engineering problems.",
 
     stats: [
         {
@@ -40,8 +40,8 @@ export const portfolio: Portfolio = {
             label: "Enterprise Customers"
         },
         {
-            value: "5+",
-            label: "Countries"
+            value: "1",
+            label: "live AI project"
         }
     ]
   },
@@ -109,8 +109,6 @@ export const portfolio: Portfolio = {
         "Testing",
         "Technical Documentation",
         "Problem Solving",
-        "Technical Leadership",
-        "Mentoring",
         "Client Communication"
       ]
     }
@@ -127,18 +125,14 @@ export const portfolio: Portfolio = {
       endDate: "Jul 2026",
 
       responsibilities: [
-        "Led the design and delivery of customer-specific publishing automation solutions for 15+ enterprise customers across 5+ countries, translating business requirements into estimates, prototypes and production releases.",
-        "Acted as the technical point of contact for customer implementations, diagnosing and resolving complex integration and data-transformation issues.",
-        "Contributed to core product development in JavaScript/TypeScript, Java and Vue/Nuxt, and took part in architecture discussions and technical design reviews.",
-        "Mentored engineers through code reviews, pairing and knowledge-sharing sessions, helping them understand complex concepts and work more independently."
+        "Sole owner of JavaScript/ExtendScript solutions on a Java-based publishing platform, supporting onboarding and existing workflows for 15+ enterprise customers.",
+        "Estimated effort, researched feasibility and proposed solutions for new customers and sales prospects with solution consultants, contributing to successful prospect engagements.",
+        "Wrote ExtendScript/JavaScript automation to apply customer rules to InDesign documents of up to thousands of pages, keeping processing time low.",
+        "Diagnosed and fixed complex defects in legacy technology, often needing multi-day investigation, and advised other teams on scripting and integration issues."
       ],
 
       technologies: [
         "JavaScript",
-        "TypeScript",
-        "Vue",
-        "Nuxt",
-        "Java",
         "ExtendScript"
       ]
     },
@@ -153,9 +147,9 @@ export const portfolio: Portfolio = {
       endDate: "Mar 2025",
 
       responsibilities: [
-        "Built and maintained enterprise publishing applications and workflow automation solutions using JavaScript, Java, XML and XSLT, including automation and XML document-processing workflows that replaced manual production steps and handled very large, high-volume documents.",
-        "Delivered customer-specific enhancements from requirements through release with QA, consultants and implementation teams, and resolved production issues across applications, data transformations and integrations, reducing recurring incidents and speeding up resolution.",
-        "Wrote unit and integration tests and contributed to CI/CD pipelines (Git, Jenkins) and code reviews to improve release reliability."
+        "Resolved hundreds of customer-facing professional services tickets covering XML/XSLT conversion and document-format conversion plugins (Java, XSLT, Gradle), and automated testing and deployments with GitHub Actions.",
+        "Moved to the JavaScript team and maintained the pure-JavaScript engine that converts XML content into InDesign documents: fixed bugs, made improvements and added automated test cases.",
+        "Extended an internal Vue.js/Node.js dashboard to show customer licence usage."
       ],
 
       technologies: [
@@ -163,6 +157,8 @@ export const portfolio: Portfolio = {
         "Java",
         "XML",
         "XSLT",
+        "Vue",
+        "Nuxt",
         "Git",
         "Jenkins",
         "CI/CD"
@@ -179,9 +175,8 @@ export const portfolio: Portfolio = {
       endDate: "Mar 2022",
 
       responsibilities: [
-        "Developed Java, XML and XSLT components and implemented customer change requests for enterprise publishing and automation workflows.",
-        "Investigated, debugged and fixed software defects and production issues.",
-        "Wrote unit and integration tests and took part in code reviews and release activities, working with senior engineers to deliver maintainable code."
+        "Wrote XSLT transformations converting customer XML into the platform’s proprietary XML format, with automated Jenkins tests.",
+        "Joined R&D and helped rewrite a bi-directional document conversion plugin (Java, XSLT, Gradle), working with a distributed team."
       ],
 
       technologies: [
